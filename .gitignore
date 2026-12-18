@@ -101,3 +101,8 @@ assets/images/sample-receipts/
 .impeccable/native-category-probe.bundle
 .impeccable/native-spending-wallet-probe*.apk
 .impeccable/native-spending-wallet-probe.bundle
+
+# Local tool and editor files
+/.superpowers/
+/.impeccable/
+/docs/screenshots/
